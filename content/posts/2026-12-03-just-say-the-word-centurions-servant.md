@@ -29,8 +29,8 @@ description: "যীশু বললেন, 'যাও! তুমি যেম�
 
 আরও পড়ুন:
 
+- [শতপতির দাস: শুধু একটা কথা বলুন — Matthew 8:5-13](https://jonathanmccallum-bn.pages.dev/2026/11/24/the-centurions-servant/)
 - [কনানীয় স্ত্রীলোক: কুকুরছানারাও টেবিল থেকে পড়া টুকরো খায়](https://jonathanmccallum-bn.pages.dev/2026/11/24/the-canaanite-woman/)
 - [দাস রাজা — তিনি তাঁহাদের পা ধুইয়া দিলেন](https://jonathanmccallum-bn.pages.dev/2026/11/24/the-servant-king/)
 - [ক্ষমা না করা দাস: অনেক ক্ষমা পেয়ে, অল্প ক্ষমা](https://jonathanmccallum-bn.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [ছাদের ফুটো দিয়ে নামানো পক্ষাঘাতগ্রস্ত লোক: চারজন বন্ধু, একটা ছাদ, একটা কথা](https://jonathanmccallum-bn.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [কুষ্ঠরোগী সুস্থ হলেন: যীশু সেই লোকটিকে স্পর্শ করলেন, যাঁকে কেউ স্পর্শ করত না](https://jonathanmccallum-bn.pages.dev/2026/11/24/the-leper-healed/)
